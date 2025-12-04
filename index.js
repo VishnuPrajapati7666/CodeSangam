@@ -1,2 +1,0 @@
-Vishnu
-console .log
